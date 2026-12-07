@@ -1,4 +1,6 @@
-## ^_^
+## <h1 align="center"> ^_^
+<img width="991" height="484" alt="image" src="https://github.com/user-attachments/assets/61eda08d-cf81-41f6-8c6b-d41b9fff0a9b" />
+
 
 <!--
 **Artwyxx/Artwyxx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
